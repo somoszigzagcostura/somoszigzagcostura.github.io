@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Zig Zag Costura</title>
+<meta name="description" content="Cursos online, clases de costura en Barcelona y recursos gratis de Zig Zag Costura. Toca el reel que viste y encuentra lo que buscas.">
+<meta property="og:title" content="Zig Zag Costura">
+<meta property="og:description" content="Cursos online, clases en Barcelona y recursos gratis para aprender a coser desde cero.">
+<link rel="icon" href="logo.svg">
+<meta name="theme-color" content="#eaad3e">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Caveat:wght@700&family=Lato:wght@400;700;900&display=swap">
+<style>
+:root{color-scheme:light;--y:#eaad3e;--t:#017f8d;--o:#d9712b;--g:#598957;--ink:#16484e;--soft:#fdf3dc}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:#fff;color:var(--ink);font:16px/1.5 Lato,Arial,sans-serif;overflow-x:clip}
+main{max-width:640px;margin:auto}
+button{font:inherit;color:inherit;cursor:pointer;border:0;background:none;padding:0}
+:focus-visible{outline:3px solid var(--o);outline-offset:2px}
+h1,h2,p{margin:0}
+.btn{display:block;width:100%;min-height:48px;padding:11px 10px;text-decoration:none;border-radius:12px;background:var(--t);color:#fff;font-weight:900;text-align:center}
+[hidden]{display:none!important}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.head{padding:20px 16px 0}
+.top{display:grid;grid-template-columns:112px 1fr;gap:12px;align-items:center}
+.ava{width:112px;height:112px;border-radius:50%;border:4px solid var(--t);background:#fff;display:grid;place-items:center}
+.ava img{display:block;width:94px;height:auto}
+.nums{display:grid;grid-template-columns:repeat(3,1fr);text-align:center;line-height:1.2;font-size:13px}
+.nums b{display:block;font-size:20px;font-weight:900}
+h1{font-size:18px;font-weight:900;margin-top:14px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:16px 0}
+.two .alt{background:var(--y);color:#fff;text-shadow:0 1px 2px #8a4a12}
+.circ{display:flex;gap:14px;overflow-x:auto;padding:4px 16px 16px;scrollbar-width:none}
+.circ button{flex:none;width:76px;font-size:13px;text-align:center}
+.circ span{display:grid;place-items:center;width:72px;height:72px;margin:0 auto 5px;border-radius:50%;border:3px solid var(--y);background:var(--soft)}
+.circ svg{width:42px;height:42px}
+.tabs{display:grid;grid-template-columns:repeat(4,1fr);position:sticky;top:0;background:#fff;z-index:2;border-bottom:1px solid #e9dcc0}
+.tabs button{min-height:50px;font-size:14px;font-weight:700;border-bottom:3px solid transparent;color:#5b7d81}
+.tabs [aria-selected=true]{color:var(--t);border-color:var(--t)}
+.hint{padding:14px 16px;font-weight:700}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:3px}
+.cov{position:relative;aspect-ratio:9/14;display:flex;flex-direction:column;overflow:hidden;text-align:center;color:#fff}
+.cov h2{font:400 clamp(16px,4.7vw,29px)/1.12 Anton,Impact,sans-serif;padding:10px 5px 0;text-wrap:balance}
+.cov svg{flex:1;width:100%;min-height:0}
+.cov small{display:block;font-size:13px;line-height:1.15;font-weight:700;padding:6px 3px;background:#fff;color:var(--t);margin:0 5px 6px;border-radius:7px}
+.y{background:var(--y)}.y h2{text-shadow:1.5px 1.5px 0 #c25f1d}
+.t{background:var(--t)}
+.s{background:var(--soft)}.s h2{color:var(--t)}.s small{background:var(--t);color:#fff}
+.list{padding:16px;display:grid;gap:12px}
+.item{display:grid;grid-template-columns:76px 1fr;gap:14px;align-items:center;text-align:left;background:var(--soft);border-radius:14px;padding:12px}
+.item i{display:grid;place-items:center;background:var(--y);border-radius:10px;height:76px}
+.item svg{width:50px;height:50px}
+.item b{display:block;font-size:17px;line-height:1.25}
+.item em{font-style:normal;color:var(--t);font-weight:900;font-size:14px}
+footer{background:var(--y);color:#fff;text-align:center;padding:30px 16px;margin-top:24px}
+footer p:first-child{font:400 30px/1.1 Anton,Impact,sans-serif;text-shadow:2px 2px 0 #c25f1d}
+footer p+p,footer a+p{color:#4a2a08;margin-top:8px}footer p a{color:inherit;display:inline-block;padding:10px 0}footer .btn{max-width:360px;margin:16px auto}
+dialog{border:0;padding:0;width:100%;max-width:640px;margin:auto auto 0;border-radius:22px 22px 0 0;color:var(--ink);background:#fff;max-height:90%}
+dialog::backdrop{background:#01424a99}
+dialog[open]{animation:up .25s ease-out}@keyframes up{from{transform:translateY(40%)}}
+.pic{background:var(--y);height:150px;display:grid;place-items:center}
+.pic svg{height:130px;width:200px}
+.txt{padding:18px 18px 22px;display:grid;gap:10px}
+.txt h2{font:400 28px/1.12 Anton,Impact,sans-serif;color:var(--t)}
+.tag{font:700 23px/1 Caveat,cursive;color:#b5511a}
+.otro{min-height:44px;display:grid;place-items:center;font-weight:700;color:var(--t);border:2px solid var(--t);border-radius:12px;text-decoration:none}
+#cerrar{min-height:44px;font-weight:700;color:var(--t)}
+</style>
+</head>
+<body>
+<main>
+<header class="head">
+<div class="top">
+<div class="ava"><img src="logo.svg" alt="Zig Zag Costura"></div>
+<div class="nums"><div><b>178 mil</b>en Instagram</div><div><b>7 años</b>enseñando</div><div><b>4,9</b>en Google</div></div>
+</div>
+<h1>Zig Zag Costura</h1>
+<p>Soy Lourdes y te enseño a coser desde cero, paso a paso. En Barcelona y online.</p>
+<div class="two"><button class="btn" data-tab="online">Cursos online</button><button class="btn alt" data-tab="bcn">Clases en Barcelona</button></div>
+</header>
+<nav class="circ" id="circ" aria-label="Destacados"></nav>
+<div class="tabs" role="tablist" id="tabs">
+<button role="tab" data-tab="reels" aria-selected="true">Reels</button><button role="tab" data-tab="online" aria-selected="false">Cursos</button><button role="tab" data-tab="bcn" aria-selected="false">Clases</button><button role="tab" data-tab="gratis" aria-selected="false">Gratis</button>
+</div>
+<section id="reels"><p class="hint">Toca la portada del reel que viste</p><div class="grid" id="grid"></div></section>
+<section id="lista" class="list" hidden></section>
+<footer><p>¿Tienes una duda?</p><p>Escríbeme y te digo qué te encaja mejor.</p><a class="btn" href="https://wa.link/q4un53">Escribirme por WhatsApp</a><p>Passatge de Cantí, 5, local 2, Poblenou, Barcelona</p><p><a href="https://www.instagram.com/zigzagcostura_/">@zigzagcostura_</a> · <a href="https://zigzagcostura.com">zigzagcostura.com</a> · <a href="https://zigzagcostura.com/aviso-legal">Aviso legal</a></p></footer>
+</main>
+<dialog id="hoja" aria-labelledby="ht"><div class="pic" id="hp"></div><div class="txt"><p class="tag" id="hk"></p><h2 id="ht"></h2><p id="hd"></p><a class="btn" id="ir"></a><a class="otro" id="reel">Volver a ver el reel</a><button id="cerrar">Seguir mirando</button></div></dialog>
+<script src="pagina.js"></script>
+</body>
+</html>
