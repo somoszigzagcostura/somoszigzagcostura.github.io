@@ -52,7 +52,12 @@ h1{font-size:18px;font-weight:900;margin-top:14px}
 .item svg{width:50px;height:50px}
 .item b{display:block;font-size:17px;line-height:1.25}
 .item em{font-style:normal;color:var(--t);font-weight:900;font-size:14px}
-footer{background:var(--y);color:#fff;text-align:center;padding:30px 16px;margin-top:24px}
+.blk{padding:30px 16px;scroll-margin-top:50px}.blk h2{font:400 30px/1.12 Anton,Impact,sans-serif;color:var(--t);margin-bottom:10px}.blk p+p,.blk p+.btn,.blk .fechas+.btn{margin-top:14px}
+.sv{background:var(--soft)}.tq{background:var(--t);color:#fff}.tq h2{color:#fff}.tq .btn{background:var(--y);color:#3d2205}.tq a:not(.btn){color:#fff}.peq{font-size:14px;margin-top:12px}.fechas a{color:var(--t);font-weight:700}
+.fechas{display:grid;gap:10px;margin:16px 0 0;padding:0;list-style:none}.fechas li{background:#fff;border-radius:14px;padding:12px 14px;border-left:6px solid var(--y)}.fechas b{display:block;font-size:17px}
+.dib svg{display:block;width:150px;height:120px;margin:0 0 10px}
+#marco iframe{display:block;width:100%;height:620px;border:0;border-radius:14px;background:#fff;margin-top:14px}
+footer{background:var(--y);color:#fff;text-align:center;padding:30px 16px}
 footer p:first-child{font:400 30px/1.1 Anton,Impact,sans-serif;text-shadow:2px 2px 0 #c25f1d}
 footer p+p,footer a+p{color:#4a2a08;margin-top:8px}footer p a{color:inherit;display:inline-block;padding:10px 0}footer .btn{max-width:360px;margin:16px auto}
 dialog{border:0;padding:0;width:100%;max-width:640px;margin:auto auto 0;border-radius:22px 22px 0 0;color:var(--ink);background:#fff;max-height:90%}
@@ -84,9 +89,13 @@ dialog[open]{animation:up .25s ease-out}@keyframes up{from{transform:translateY(
 </div>
 <section id="reels"><p class="hint">Toca la portada del reel que viste</p><div class="grid" id="grid"></div></section>
 <section id="lista" class="list" hidden></section>
-<footer><p>¿Tienes una duda?</p><p>Escríbeme y te digo qué te encaja mejor.</p><a class="btn" href="https://wa.link/q4un53">Escribirme por WhatsApp</a><p>Passatge de Cantí, 5, local 2, Poblenou, Barcelona</p><p><a href="https://www.instagram.com/zigzagcostura_/">@zigzagcostura_</a> · <a href="https://zigzagcostura.com">zigzagcostura.com</a> · <a href="https://zigzagcostura.com/aviso-legal">Aviso legal</a></p></footer>
+<section id="proximos" class="blk sv" style="margin-top:24px"><h2>Próximos cursos</h2><div id="agenda"></div></section>
+<section id="newsletter" class="blk tq"><h2>Entre costuras, mi newsletter</h2><p>Cada quince días te mando trucos, consejos, patrones gratis e ideas de proyectos para hacer con tu máquina de coser. También te aviso de mis cursos y talleres.</p><a class="btn" id="sus" href="https://tally.so/r/NqLpJl">Suscribirme</a><div id="marco"></div><p class="peq">Es gratis y te das de baja cuando quieras. <a href="legal.html#privacidad">Política de privacidad</a></p></section>
+<section id="arreglos" class="blk dib"><div id="da"></div><h2>Arreglos de ropa</h2><p>También arreglo ropa en mi taller de Poblenou: bajos, cremalleras, ajustes de talla y pequeñas reparaciones.</p><p>Mándame una foto de la prenda, dime qué necesitas y te digo si puedo hacerlo, cuánto cuesta y cuándo estaría.</p><a class="btn" href="https://wa.me/34607880416?text=Hola%2C%20Lourdes.%20Quiero%20arreglar%20una%20prenda.%20Te%20mando%20una%20foto%3A">Enviar una foto por WhatsApp</a></section>
+<section id="marcas" class="blk sv"><h2>Colaboraciones con marcas</h2><p>En Instagram me siguen más de 178.000 personas que cosen o quieren aprender, casi todas hispanohablantes. He colaborado con xTool, Prym, MPattern y Poolin.</p><p>Si tienes una marca de costura, telas, máquinas o herramientas creativas, cuéntame qué tienes en mente y te envío mi media kit.</p><a class="btn" href="mailto:somoszigzagclub@gmail.com?subject=Colaboraci%C3%B3n%20con%20Zig%20Zag%20Costura">Proponer una colaboración</a><p class="peq">somoszigzagclub@gmail.com</p></section>
+<footer><p>¿Tienes una duda?</p><p>Escríbeme y te digo qué te encaja mejor.</p><a class="btn" href="https://wa.link/q4un53">Escribirme por WhatsApp</a><p>Passatge de Cantí, 5, local 2, Poblenou, Barcelona</p><p><a href="https://www.instagram.com/zigzagcostura_/">@zigzagcostura_</a> · <a href="https://zigzagcostura.com">zigzagcostura.com</a></p><p><a href="legal.html#aviso">Aviso legal</a> · <a href="legal.html#privacidad">Privacidad</a> · <a href="legal.html#cookies">Cookies</a> · <a href="legal.html#condiciones">Condiciones de contratación</a></p></footer>
 </main>
 <dialog id="hoja" aria-labelledby="ht"><div class="pic" id="hp"></div><div class="txt"><p class="tag" id="hk"></p><h2 id="ht"></h2><p id="hd"></p><a class="btn" id="ir"></a><a class="otro" id="reel">Volver a ver el reel</a><button id="cerrar">Seguir mirando</button></div></dialog>
-<script src="pagina.js"></script>
+<script src="pagina.js?v=2"></script>
 </body>
 </html>
