@@ -11,7 +11,10 @@ web:svg(`<rect x="18" y="24" width="164" height="112" rx="9" fill="${T}"/><rect 
 tela:svg(`<path d="M52 52h124v90H52z" fill="${O}"/><path d="M76 52v90M106 52v90M136 52v90M166 52v90" stroke="${C}" stroke-width="5" opacity=".6"/><rect x="24" y="24" width="152" height="34" rx="17" fill="#b95718"/><circle cx="41" cy="41" r="17" fill="${C}"/><circle cx="41" cy="41" r="8" fill="${O}"/><path d="M52 150h124" stroke="${W}" stroke-width="11"/><path d="M62 145v10M80 145v10M98 145v10M116 145v10M134 145v10M152 145v10M168 145v10" stroke="${D}" stroke-width="2"/>`),
 cojin:svg(`<ellipse cx="100" cy="152" rx="76" ry="7" fill="${D}" opacity=".25"/><path d="M28 24q72 18 144 0-16 62 0 124-72-16-144 0 16-62 0-124z" fill="${T}"/><path d="M100 33v107" stroke="${D}" stroke-width="5"/><path d="M42 40q58 12 116 0-11 46 0 93-58-11-116 0 11-46 0-93z" fill="none" stroke="${W}" stroke-width="3" stroke-dasharray="8 6"/>`),
 borde:svg(`<path d="M20 24h124v126H20z" fill="${C}"/><path d="M128 24h16v126h-16z" fill="#f0dcae"/><path d="M144 26l-24 12 24 12-24 12 24 12-24 12 24 12-24 12 24 12-24 12 24 12" fill="none" stroke="${O}" stroke-width="5"/><path d="M110 24v126" stroke="${O}" stroke-width="4"/><path d="M154 40l22-6M154 84h24M154 128l22 6" stroke="${W}" stroke-width="4"/>`),
-libro:svg(`<path d="M50 20h100v130H50z" fill="${T}"/><path d="M50 20h14v130H50z" fill="${D}"/><path d="M76 44h60M76 58h42" stroke="${W}" stroke-width="7"/><path d="M76 116l10-9 10 9 10-9 10 9 10-9 10 9" fill="none" stroke="#eaad3e" stroke-width="5"/>`)
+libro:svg(`<path d="M50 20h100v130H50z" fill="${T}"/><path d="M50 20h14v130H50z" fill="${D}"/><path d="M76 44h60M76 58h42" stroke="${W}" stroke-width="7"/><path d="M76 116l10-9 10 9 10-9 10 9 10-9 10 9" fill="none" stroke="#eaad3e" stroke-width="5"/>`),
+sobre:svg(`<rect x="24" y="36" width="152" height="104" rx="8" fill="${W}"/><path d="M28 42l72 56 72-56" fill="none" stroke="${O}" stroke-width="6"/><path d="M28 136l50-44M172 136l-50-44" stroke="${T}" stroke-width="4" stroke-dasharray="9 6"/>`),
+marca:svg(`<path d="M30 74l54-46h84q8 0 8 8v76q0 8-8 8H84z" fill="${T}"/><circle cx="66" cy="74" r="9" fill="${W}"/><path d="M57 74Q20 90 14 146" fill="none" stroke="${O}" stroke-width="5"/><path d="M96 56h60M96 74h60M96 92h38" stroke="${W}" stroke-width="7"/>`),
+panta:svg(`<path d="M56 20h88l16 130h-44l-16-84-16 84H40z" fill="${T}"/><path d="M56 20h88l2 16H54z" fill="${D}"/><path d="M42 134h44M114 134h44" stroke="#eaad3e" stroke-width="5" stroke-dasharray="8 5"/><path d="M100 36v28" stroke="${W}" stroke-width="4"/>`)
 };
 // Destinos: para cambiar un enlace, se cambia su «url»
 const I='https://www.instagram.com/reel/',Y='https://tally.so/r/';
@@ -28,19 +31,28 @@ g3:{a:'web',k:'PDF gratis',n:'12 webs con patrones gratis',d:'Mi lista de págin
 g4:{a:'recto',k:'PDF gratis',n:'7 errores que te impiden aprender a coser',d:'Los fallos más habituales cuando se empieza desde cero.',b:'Recibir la guía',url:Y+'pbp5E1'},
 g5:{a:'tij',k:'PDF gratis',n:'10 herramientas de costura',d:'Mi selección de herramientas para coser.',b:'Recibir la lista',url:Y+'bZWkbe'}
 };
-const circ=[['ini','Iniciación'],['c1','Clases'],['bol','Bolsos'],['eb','Ebook'],['g1','Gratis']];
+// Próximos grupos: día en que empieza (año-mes-día), título y detalle. Cuando empiezan, desaparecen solos
+const F=[['2027-01-11','Lunes 11, 18 y 25 de enero','De 18:00 a 20:00'],['2027-01-13','Miércoles 13, 20 y 27 de enero','De 10:30 a 12:30'],['2027-01-22','Intensivo: viernes 22 y 29 de enero','De 17:00 a 20:00']];
+const hoy=new Date().toLocaleDateString('sv-SE',{timeZone:'Europe/Madrid'}),G2=F.filter(f=>f[0]>=hoy);
+if(!G2.length)Object.assign(P.c1,{k:'En Poblenou, Barcelona',d:'Seis horas para empezar de cero y llevarte hecha una tote bag forrada y con bolsillo. Escríbeme y te digo cuándo empieza el próximo grupo.',b:'Preguntar por WhatsApp',url:'https://wa.link/q4un53'});
+$('agenda').innerHTML=(G2.length?`<p><b>Curso de iniciación en Barcelona.</b> Seis horas, 80 € con materiales y máquina incluidos. Haces una tote bag forrada y con bolsillo. Son 10 plazas por grupo.</p><ul class="fechas">${G2.map(f=>`<li><b>${f[1]}</b>${f[2]}</li>`).join('')}</ul><a class="btn" href="${P.c1.url}">Elegir mi grupo</a>`:`<p><b>Curso de iniciación en Barcelona.</b> Estoy preparando las próximas fechas. Escríbeme y te aviso.</p><a class="btn" href="https://wa.link/q4un53">Preguntar por WhatsApp</a>`)
++`<ul class="fechas"><li><b>Curso online de iniciación</b>Empiezas cuando quieras y vas a tu ritmo. <a href="${P.ini.url}">Ver el curso</a></li><li><b>Curso de bolsos y neceseres</b>En 2027. Con la lista prioritaria tendrás descuento. <a href="${P.bol.url}">Apuntarme</a></li></ul>`;
+$('da').innerHTML=A.panta;
+$('sus').onclick=e=>{e.preventDefault();$('marco').innerHTML='<iframe title="Formulario de la newsletter" src="https://tally.so/embed/NqLpJl?alignLeft=1&hideTitle=1"></iframe>';e.target.hidden=true};
+const circ=[['ini','Iniciación'],['c1','Clases'],['bol','Bolsos'],['eb','Ebook'],['g1','Gratis'],['#arreglos','Arreglos','panta'],['#newsletter','Newsletter','sobre'],['#marcas','Marcas','marca']];
 // Reels: color, dibujo, título, destino, etiqueta, código del reel
 const R=[['y','patron','Patrones con tus medidas','g3','PDF gratis','DQcU7rpjEQ_'],['t','tela','¿Cuánta tela compro?','eb','Ebook','DQrNBlTDD2S'],['s','web','Patrones gratis en español','g3','PDF gratis','DWo581aDJAj'],
 ['s','hilo','¿Qué tensión lleva cada tela?','g2','PDF gratis','DR5CTW4DKoI'],['y','cojin','Funda de cojín sin cremallera','ini','Curso online','DW4hoRCDEDu'],['t','borde','¿No tienes overlock?','eb','Ebook','DQCWOsUjFbI'],
 ['y','bolso','Que tu bolso no quede raro','bol','Lista de bolsos','DRIGdmtDFOW'],['s','maq','Tu primer bolso hecho por ti','c1','Clases','DQT6YuUDKHi'],['y','recto','Si te cuesta coser recto','ini','Curso online','DQXSlIxDPZL']];
 const L={online:['ini','eb','bol'],bcn:['c1','c2','c3'],gratis:['g1','g2','g3','g4','g5']};
-$('circ').innerHTML=circ.map(([p,n])=>`<button data-p="${p}"><span>${A[P[p].a]}</span>${n}</button>`).join('');
+$('circ').innerHTML=circ.map(([p,n,a])=>`<button data-${a?'ir':'p'}="${p}"><span>${A[a||P[p].a]}</span>${n}</button>`).join('');
 $('grid').innerHTML=R.map(([c,a,h,p,l,v])=>`<button class="cov ${c}" data-p="${p}" data-v="${v}" data-a="${a}"><h2>${h}</h2>${A[a]}<small>${l}</small></button>`).join('');
 let act;
 const tab=t=>{document.querySelectorAll('#tabs button').forEach(b=>b.setAttribute('aria-selected',b.dataset.tab===t));
 $('reels').hidden=t!=='reels';$('lista').hidden=t==='reels';
 if(L[t])$('lista').innerHTML=L[t].map(p=>`<button class="item" data-p="${p}"><i>${A[P[p].a]}</i><span><em>${P[p].k}</em><b>${P[p].n}</b></span></button>`).join('');};
-document.addEventListener('click',e=>{const b=e.target.closest('[data-tab],[data-p]');if(!b)return;
+document.addEventListener('click',e=>{const b=e.target.closest('[data-tab],[data-p],[data-ir]');if(!b)return;
+if(b.dataset.ir){document.querySelector(b.dataset.ir).scrollIntoView({behavior:'smooth'});return}
 if(b.dataset.tab){tab(b.dataset.tab);if(b.classList.contains('btn'))$('tabs').scrollIntoView({behavior:'smooth'});return}
 act=P[b.dataset.p];$('hp').innerHTML=A[b.dataset.a||act.a];$('hk').textContent=act.k;$('ht').textContent=act.n;$('hd').textContent=act.d;$('ir').textContent=act.b;$('ir').href=act.url;$('reel').hidden=!b.dataset.v;$('reel').href=I+b.dataset.v+'/';$('hoja').showModal();});
 $('cerrar').onclick=()=>$('hoja').close();
